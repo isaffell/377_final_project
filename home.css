@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(221, 235, 215);
+}
+
+/* header ! */
+.header{
+    display: flex;
+    color: rgb(97, 105, 93);
+    background-color: rgb(149, 168, 141); 
+    border-color: rgb(97, 105, 93);
+    border-radius: 80px;
+    border-width: 10px;
+    width: 100%;
+    height: 10%;
+    
+}
+/* button bar */
+.button_bar{
+    text-align:center;
+    background-color: rgb(91, 27, 27);
+    color: rgb(233, 190, 205);
+    width: 100%; 
+}
+.button_bar ul {
+    display: flex;
+    justify-content: center;
+    padding: 1px 10px; 
+    cursor: pointer;
+    list-style-type: none;
+
+}
+.button_bar li {
+    padding: 10px 25px;
+}
+
+.button_bar li:hover {
+    background-color:rgb(233, 190, 205);
+    color: rgb(91, 27, 27);
+}
+
+
