@@ -4,21 +4,23 @@ body{
 
 /* header ! */
 .header{
-    display: flex;
+    /* display: flex; */
     color: rgb(97, 105, 93);
     background-color: rgb(149, 168, 141); 
     border-color: rgb(97, 105, 93);
-    border-radius: 80px;
-    border-width: 10px;
-    width: 100%;
-    height: 10%;
-    
+    border-radius: 100px;
+    padding: 20px 40px;
+    text-align: left;
+}
+
+header h1{
+    margin: 0;
 }
 /* button bar */
 .button_bar{
     text-align:center;
-    background-color: rgb(91, 27, 27);
-    color: rgb(233, 190, 205);
+    background-color:  rgb(149, 168, 141);
+    color: rgb(221, 235, 215);
     width: 100%; 
 }
 .button_bar ul {
@@ -39,3 +41,16 @@ body{
 }
 
 
+.carousel{
+    width:25%;
+    max-width:600px;
+    margin:30px 0 30px 30px;
+    border-radius:25px;
+    overflow: hidden;
+}
+.carousel img {
+    width:100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
