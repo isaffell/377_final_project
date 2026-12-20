@@ -113,6 +113,46 @@ app.patch('/api/orders/:id', async (req, res) => {
   res.json({message: 'Order completed!'});
 });
 
+// exactCup api integration 
+// endpoint
+let cachedUnits = null;
+app.get('/api/units', async (req,res) => {
+  try{
+    if (cachedUnits){
+      return res.json(cachedUnits);
+    }
+    const response =  await fetch( 
+      'https://exactcup.github.io/api/v1/units.json'
+    );
+    if (!response.ok) {
+      throw new Error('Unable to retrieve EactCup data');
+    }
+    const data = await response.json();
+    const ingredientResponse = await fetch(
+      'https://exactcup.github.io/api/v1/ingredients.json'
+    ); 
+    if (!ingredientResponse.ok) {
+      throw new Error ("Ingredient data not found");
+    }
+
+    const ingredientData = await ingredientResponse.json(); 
+    data.brownSugar = ingredientData.ingredients.find(
+      ingredient => ingredient.slug === "brown-sugar"
+    );
+    if (!data.brownSugar){
+      throw new Error ("Brown sugar data not found");
+    }
+    cachedUnits = data;
+
+    res.json(data);
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({
+      message: 'Unable to retrieve conversion data'
+    });
+  }
+});
+
 app.listen(port, () => {
   console.log(`App is available on port: ${port}`);
 });
