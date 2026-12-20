@@ -4,6 +4,7 @@
         <title> ONEU Women's Morning Time Café Barista Workspace </title>
          <link rel="stylesheet" href="barista.css" >
          <script src="https://exactcup.github.io/api/v1/" ></script>
+         <script src="https://cdn.jsdelivr.net/npm/chart.js@4" ></script>
          <script src="barista.js" defer ></script>
          
     </head>
@@ -35,6 +36,12 @@
                 <div class="ingredient_totals">
                     <h2>ingredients needed</h2>
                     <div id="ingredient-list"></div>
+                </div>
+                <div class="chart_section">
+                    <h2>current drinks</h2>
+                    <div class="chart_container">
+                    <canvas id="drink-chart"> </canvas>
+                    </div>
                 </div>
             </div>
 

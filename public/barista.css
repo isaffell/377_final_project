@@ -41,6 +41,7 @@ header h1{
 }
 .barista{
     display:flex;
+    flex-wrap: wrap;
     align-items:flex-start;
     gap:20px;
     margin: 30px; 
@@ -91,7 +92,21 @@ header h1{
     background-color:rgb(238, 209, 219);
     color: rgb(100, 35, 35);
 }
+.chart_section {
+    flex-basis:100%;
+    box-sizing: border-box;
+    background-color:rgb(238, 209, 219);
+    color: rgb(100, 35, 35);
+    border: 2px solid rgb(100, 35, 35);
+    border-radius:30px;
+    padding: 30px;
 
+}
+.chart_container {
+    position: relative;
+    width:100%;
+    height: 300px;
+}
 
 footer {
     text-align: center;

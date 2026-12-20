@@ -41,6 +41,8 @@ async function getOrders(){
 
         });
         await calculateIngredients(orders);
+        // display graph
+        displayDrinkChart(orders)
     }catch (error){
         orderList.textContent = "Unable to retrieve order";
     }
@@ -181,4 +183,45 @@ async function calculateIngredients(orders) {
         console.error(error);
         ingredientList.textContent = "Unable to calculate ingredients";
     }
+}
+function displayDrinkChart(orders) {
+    const drinkTypes = ["latte", "rizzy", "brown sugar shaken espresso", 
+        "matcha", "brown sugar matcha"];
+    const drinkCounts = drinkTypes.map (drink => orders.filter(
+        order => order.drink === drink
+    ).length);
+    const canvas = document.getElementById("drink-chart");
+    const existingChart = Chart.getChart(canvas); 
+    if (existingChart) {
+        existingChart.destroy();
+    }
+    new Chart(canvas, {
+        type: "bar", data: {
+            labels: drinkTypes, 
+            datasets: [{
+            label: "Pending orders", data: drinkCounts, 
+            backgroundColor:"rgb(100,35,35)", borderRadius:6
+            }]
+
+        },
+        options: {
+            indexAxis :"y", 
+            responsive:true,
+            maintainAspectRatio :false,
+            plugins: {
+                legend:{
+                    display:false 
+                }
+            }, 
+            scales: {
+                x: {
+                    beginAtZero:true,
+                    ticks: {
+                        // only whole numbers
+                        stepSize:1 
+                    }
+                }
+            }
+        }
+    })
 }
