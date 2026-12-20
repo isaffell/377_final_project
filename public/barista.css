@@ -1,0 +1,100 @@
+body{
+    background-color: rgb(221, 235, 215);
+}
+
+/* header ! */
+.header{
+    /* display: flex; */
+    color: rgb(97, 105, 93);
+    background-color: rgb(149, 168, 141); 
+    border: 3px solid rgb(97, 105, 93);
+    border-radius: 100px;
+    padding: 20px 40px;
+    text-align: left;
+}
+
+header h1{
+    margin: 0;
+}
+/* button bar */
+.button_bar{
+    text-align:center;
+    background-color:  rgb(149, 168, 141);
+    color: rgb(221, 235, 215);
+    width: 100%; 
+}
+.button_bar ul {
+    display: flex;
+    justify-content: center;
+    padding: 1px 10px; 
+    cursor: pointer;
+    list-style-type: none;
+
+}
+.button_bar li {
+    padding: 10px 25px;
+}
+
+.button_bar li:hover {
+    background-color:rgb(233, 190, 205);
+    color: rgb(91, 27, 27);
+}
+.barista{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+    margin: 30px; 
+}
+.current_orders {
+    flex:3;
+    color: rgb(100, 35, 35);
+    
+}
+
+.ingredient_totals {
+    padding:30px;
+    flex:2;
+    background-color:rgb(238, 209, 219);
+    color: rgb(100, 35, 35);
+    border: 2px solid rgb(100, 35, 35);
+    border-radius:40px;
+    
+}
+.order_card {
+    padding:20px;
+    flex:2;
+    background-color:rgb(238, 209, 219);
+    color: rgb(100, 35, 35);
+    border: 2px solid rgb(100, 35, 35);
+    border-radius:30px;
+   
+    
+}
+
+#order-list {
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+}
+.complete_button {
+    color:rgb(238, 209, 219);
+    background-color: rgb(100, 35, 35);
+    border-radius: 50px;
+    padding: 15px 25px;
+    cursor: pointer;
+    flex:1;
+    text-align: center;
+    font-size: 16px; 
+
+}
+.complete_button:hover{
+    background-color:rgb(238, 209, 219);
+    color: rgb(100, 35, 35);
+}
+
+
+footer {
+    text-align: center;
+    color: rgb(97, 105, 93);
+}
+

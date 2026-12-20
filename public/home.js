@@ -1,7 +1,7 @@
 
 // carousel code
 const images = [
-    "coffee_with_foam.jpg", "matcha.jpg", "veronica.jpg", "wmt_present.jpg"
+    "images/coffee_with_foam.jpg", "images/matcha.jpg", "images/veronica.jpg", "images/wmt_present.jpg"
 ];
 let currentIndex=0; 
 function changeImage() {
