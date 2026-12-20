@@ -1,0 +1,109 @@
+<html> 
+    <head>
+        <!-- header/title -->
+        <title> ONEU Women's Morning Time Café - Orders </title>
+         <link rel="stylesheet" href="order.css" >
+         <script src="https://exactcup.github.io/api/v1/" ></script>
+         <script src="order.js" ></script>
+         
+    </head>
+    <body> 
+        <header> 
+            <div class="header" >
+                <h1> Place your order! </h1>
+            </div>
+        </header>
+
+        <!-- nav bar -->
+        <main> 
+            <div class="button_bar"> 
+                <ul> 
+                    <li onclick="window.location.href='home.html'">Home</li>
+                    <li onclick="window.location.href='order.html'">Order</li>
+                    <li onclick="window.location.href='barista.html'">Barista</li>
+                    <li onclick="window.location.href='about.html'">About</li>
+                    <li onclick="window.location.href='menu.html'">Menu</li>
+                </ul>
+            </div> 
+            <div class ="order_form">
+                <h2> what are you sipping? </h2>
+                <form id="drink-order"> 
+                    <!-- customer name -->
+                    <label for="name">your name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <br>
+                    <br> 
+                    <!-- customer drink selection -->
+                     <label for="drink">choose your drink:</label>
+                     <select id="drink" name="drink" required> 
+                        <option value=""></option>
+                        <option value="latte">latte</option>
+                        <option value="rizzy">rizzy</option>
+                        <option value="brown sugar shaken espresso">brown sugar shaken espresso</option>
+                        <option value="matcha">matcha</option>
+                        <option value="brown sugar matcha">brown sugar matcha</option>
+                     </select>
+
+                     <!-- hot or iced -->
+                      <br> <br>
+                      <label>temperature:</label>
+                      <div class="temperature">
+                        <label>
+                            <input type="radio" name="temperature" value="iced" required> 
+                            iced
+                        </label>
+                        <label>
+                            <input type="radio" name="temperature" value="hot" required> 
+                            hot
+                        </label>
+                      </div>
+                      <!-- milk selection -->
+                       <br><br>
+                    <label for="milk">milk:</label>
+                     <select id="milk" name="milk" required> 
+                        <option value=""></option>
+                        <option value="almond milk">almond milk</option>
+                        <option value="oat milk">oat milk</option>
+                        <option value="whole milk">whole milk</option>
+                        <option value="2% milk">2% milk</option>
+                     </select>
+
+                     <!-- syrup selection -->
+                      <br><br>
+                      <label for="syrup">syrup:  </label>
+                      <p> *if you chose a drink special, do not enter a syrup flavor*</p>
+                      <p> *sf indicates sugar free*</p>
+                     <select id="syrup" name="syrup"> 
+                        <option value=""></option>
+                        <option value="vanilla">vanilla</option>
+                        <option value="french vanilla">french vanilla</option>
+                        <option value="sf vanilla">sf vanilla</option>
+                        <option value="sf french vanilla">sf french vanilla</option>
+                        <option value="caramel">caramel</option>
+                        <option value="peppermint">peppermint</option>
+                        <option value="white chocolate">white chocolate</option>
+                        <option value="brown sugar cinnamon">brown sugar cinnamon</option>
+                        <option value="lavender">lavender</option>
+                        <option value="mango">mango</option>
+                        <option value="sf raspberry">sf raspberry</option>
+                     </select>
+                     <br><br> 
+                     <label for ="notes">notes or allergies:</label>
+                     <br>
+                     <textarea id="notes" name="notes"
+                     placeholder="anything else we should know?"></textarea>
+                     <br><br>
+                     <button type="submit" class="submit_order">
+                        place order
+                     </button>
+
+
+                </form>
+            </div>
+        </main>
+        
+   
+    <footer> 
+        <p>ONEU WMT Café est. 2025</p> 
+    </footer>
+</html>
