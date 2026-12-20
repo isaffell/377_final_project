@@ -16,10 +16,31 @@ form.addEventListener("submit", async (event) => {
         if (!response.ok) {
             throw new Error("Unable to place order");
         }
-        alert ("Order is placed!");
+        // sweet alert js 
+        Swal.fire({
+            title: "order placed!",
+            text: "your drink is in the queue. See you at WMT!",
+            icon:"success",
+            background: "rgb(238,209,219)",
+            color: "rgb(100,35,35)",
+            confirmButtonColor: "rgb(100,35,35)",
+            confirmButtonText: "thank you!"
+        });
+
+
         form.reset();
+        
     } catch (error) {
         console.error(error);
-        alert("Unable to place order");
+        Swal.fire({ 
+        title: "unable to place order!",
+            text: "please try again!",
+            icon:"error",
+            background: "rgb(238,209,219)",
+            color: "rgb(100,35,35)",
+            confirmButtonColor: "rgb(100,35,35)",
+            confirmButtonText: "thank you!"
+
+    });
     }
 });
